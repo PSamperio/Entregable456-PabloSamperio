@@ -1,28 +1,77 @@
 
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fantasy RPG</title>
+
     <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+    <script  src="script.js" defer></script>
 </head>
+
 <body>
 
-    <header>
+    <header id="header">
         <h1>Fantasy RPG</h1>
+        <button id="button-game" class="navButtons" >Tienda</button><button id="button-help" class="navButtons">Ayuda</button><button id="button-sheet" class="navButtons">Ficha Personaje</button>
     </header>
 
     <main>
+
         <div id="container">
 
+            <!-- CREACIÓN DEL PERSONAJE -->
+            <section id="create-character" >
+
+            </section>
+
+
+            <!-- JUEGO -->
+            <section id="game-view" hidden>
+                <h2>hola</h2>
+                <!-- PANEL DEL PERSONAJE -->
+                <section id="character-panel" hidden>
+                    <h2>Personaje:</h2>
+                </section>
+
+                <!-- TIENDA -->
+                <section id="shop" hidden>
+                    <h2>Tienda</h2>
+                </section>
+
+                <!-- INVENTARIO -->
+                <section id="inventory" hidden>
+                    <h2>Inventario</h2>
+                </section>
+
+                <!-- MISIONES -->
+                <section id="missions" hidden>
+                    <h2>Misiones</h2>
+                </section>
+
+                <!-- HISTORIAL -->
+                <section id="history" hidden>
+                    <h2>Historial:</h2>
+                </section>
+
+            </section>
+
+
+            <!-- AYUDA -->
+            <section id="help-view" hidden>
+                <h2>Ayuda</h2>
+            </section>
+
         </div>
+
     </main>
 
     <footer>
-        <p>Fantasy RPG - Todos los derechos reservados</p>
+
     </footer>
 
 </body>
+
 </html>
