@@ -8,14 +8,14 @@
     <title>Fantasy RPG</title>
 
     <link rel="stylesheet" href="style.css">
-    <script  src="script.js" defer></script>
+    <script type="module"  src="script.js" defer></script>
 </head>
 
 <body>
 
     <header id="header">
         <h1>Fantasy RPG</h1>
-        <button id="button-game" class="navButtons" >Tienda</button><button id="button-help" class="navButtons">Ayuda</button><button id="button-sheet" class="navButtons">Ficha Personaje</button>
+        <button id="game" class="navButtons" >Tienda</button><button id="help" class="navButtons">Ayuda</button><button id="sheet" class="navButtons">Ficha Personaje</button>
     </header>
 
     <main>
@@ -23,45 +23,72 @@
         <div id="container">
 
             <!-- CREACIÓN DEL PERSONAJE -->
-            <section id="create-character" >
+            <section id="character-view" class="view">
+                <h1>Crea tu personaje</h1>
+                <form id="form-character" novalidate>
 
+                <label for="input-name">NOMBRE:</label>
+                <input type="text" id="input-name" placeholder="Jensen Huang">
+                <span class="error-message" id="error-name"></span></br>
+
+                <label for="input-code">CODIGO:</label>
+                <input type="text" id="input-code" placeholder="ADV-123a">
+                <span class="error-message" id="error-code"></span></br>
+
+                <label for="input-age">EDAD:</label>
+                <input type="text" id="input-age" class="input" placeholder="18-99">
+                <span class="error-message" id="error-age"></span></br>
+
+
+                <label for="input-class">CLASE:</label>
+                <select id="input-class" required>
+                    <option value="guerrero">GUERRERO</option>
+                    <option value="mago">MAGO</option>
+                    <option value="arquero">ARQUERO</option>
+                </select>
+                <button type="submit">CREAR PERSONAJE</button>
+
+                </form>
+                    
             </section>
 
 
             <!-- JUEGO -->
-            <section id="game-view" hidden>
-                <h2>hola</h2>
+            <section id="game-view" class="view" hidden>
                 <!-- PANEL DEL PERSONAJE -->
-                <section id="character-panel" hidden>
+                <section id="character-panel" >
                     <h2>Personaje:</h2>
                 </section>
 
                 <!-- TIENDA -->
-                <section id="shop" hidden>
+                <section id="shop">
                     <h2>Tienda</h2>
                 </section>
 
                 <!-- INVENTARIO -->
-                <section id="inventory" hidden>
+                <section id="inventory" >
                     <h2>Inventario</h2>
                 </section>
 
                 <!-- MISIONES -->
-                <section id="missions" hidden>
+                <section id="missions" >
                     <h2>Misiones</h2>
                 </section>
 
                 <!-- HISTORIAL -->
-                <section id="history" hidden>
+                <section id="history" >
                     <h2>Historial:</h2>
                 </section>
 
             </section>
 
-
             <!-- AYUDA -->
-            <section id="help-view" hidden>
+            <section id="help-view" class="view" hidden>
                 <h2>Ayuda</h2>
+            </section>
+
+            <section id="sheet-view" class="view" hidden>
+                <h2>Ficha Personaje</h2>
             </section>
 
         </div>
