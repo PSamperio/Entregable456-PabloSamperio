@@ -21,16 +21,23 @@ export class Player{
     }
 
 
-    buy(){
+    buy(item){
+        if(this.canBeBought(item.price)===true){
+            this.inventory.push(item);
+            this.gold-=item.price;
+            return true;
+        }else{
+            return false;
+        }
 
     }
 
-    sell(){
-
+    sell(item, player){
+        player.addGold(item.giveBack());
     }
 
     addGold(amount){
-
+        this.gold+=amount;
     }
     
 }
