@@ -34,6 +34,12 @@ export class Player{
 
     sell(item, player){
         player.addGold(item.giveBack());
+        const indexToDelete=this.inventory.findIndex(i=> i.id===item.id);
+
+            if(indexToDelete!==-1){
+                this.inventory.splice(indexToDelete, 1);
+
+            }
     }
 
     addGold(amount){

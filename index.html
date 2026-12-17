@@ -72,14 +72,25 @@
                 <section id="shop">
                     <h2>Tienda</h2>
 
+                    <input type="search" id="item-searcher">
+                    <select id="category-searcher">
+                        <option value="Todos" selected>Todos</option>
+                        <option value="Armas">Armas</option>
+                        <option value="Armaduras">Armaduras</option>
+                        <option value="Pociones">Pociones</option>
+                    </select>
+
                     <ul id="item-list"></ul>
+
+                    <p id="empty-shop">No se encontró ningun objeto</p>
                 </section>
 
                 <!-- INVENTARIO -->
                 <section id="inventory" >
                     <h2>Inventario</h2>
 
-                    <ul id=""></ul>
+                    <ul id="inventory-list"></ul>
+                    <p id="sum-sells"></p>
                 </section>
 
                 <!-- MISIONES -->
@@ -89,11 +100,13 @@
                         <!--Mision generada-->
 
                     </ul>
+                    <p id="mission-result"></p>
                 </section>
 
                 <!-- HISTORIAL -->
                 <section id="history" >
                     <h2>Historial:</h2>
+                    <ul id="history-list"></ul>
                 </section>
 
             </section>
